@@ -67,7 +67,7 @@ The links below point to reference documentation and community resources that ar
 | [Text API](https://dot.mindreset.tech/docs/service/open/text_api) | Send text content to Dot devices. |
 | [Image API](https://dot.mindreset.tech/docs/service/open/image_api) | Send image content to Dot devices. |
 | [Canvas API](https://dot.mindreset.tech/docs/service/open/canvas_api) | Create structured visual content for Dot devices. |
-| [Skills](https://dot.mindreset.tech/docs/service/open/skill) | Build reusable device content workflows. |
+| [Dot Assistant](https://dot.mindreset.tech/docs/service/open/connect-your-agent) | Build reusable device content workflows. |
 
 ### Content and Community
 

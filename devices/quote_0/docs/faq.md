@@ -13,7 +13,7 @@ The most relevant content APIs are:
 - Text API: https://dot.mindreset.tech/docs/service/open/text_api
 - Image API: https://dot.mindreset.tech/docs/service/open/image_api
 - Canvas API: https://dot.mindreset.tech/docs/service/open/canvas_api
-- Skills: https://dot.mindreset.tech/docs/service/open/skill
+- Dot Assistant: https://dot.mindreset.tech/docs/service/open/connect-your-agent
 
 ## Where are community software and hardware examples?
 
